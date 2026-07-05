@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">login-schoolStem</string>
+    <string name="title_activity_main">login-schoolStem</string>
+    <string name="package_name">com.loginsystem.app</string>
+    <string name="custom_url_scheme">com.loginsystem.app</string>
+</resources>
